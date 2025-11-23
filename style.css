@@ -1,0 +1,42 @@
+/* Global styles */
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background-color: #f8f9fa;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Ensure footer sticks to bottom if content is short */
+footer {
+    margin-top: auto;
+}
+
+/* Hero section on home page */
+.hero-section {
+    background: linear-gradient(135deg, #0d6efd, #6610f2);
+    padding: 4rem 0;
+}
+
+.hero-image {
+    max-height: 320px;
+    object-fit: cover;
+}
+
+/* Section headings */
+section h2 {
+    font-weight: 700;
+}
+
+/* Cards */
+.card img {
+    max-height: 200px;
+    object-fit: cover;
+}
+
+/* Small screen adjustments */
+@media (max-width: 576px) {
+    .hero-section {
+        padding: 3rem 0;
+    }
+}
